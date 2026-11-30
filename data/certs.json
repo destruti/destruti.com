@@ -1,5 +1,21 @@
 [
     {
+        "image": "/certificates/img/YHKF9QHVUNKN.png",
+        "title": "AI Automation with Claude",
+        "issued": "Issued Nov 2026",
+        "skills": "Claude, AI, Anthropic",
+        "credential_id": "YHKF9QHVUNKN",
+        "link": "https://www.coursera.org/account/accomplishments/verify/YHKF9QHVUNKN"
+    },
+    {
+        "image": "/certificates/img/VFNFHFYS1ZGC.png",
+        "title": "Introduction to AI",
+        "issued": "Issued Nov 2026",
+        "skills": "AI, Artificial Intelligence, Google, Google AI",
+        "credential_id": "VFNFHFYS1ZGC",
+        "link": "https://www.coursera.org/account/accomplishments/verify/VFNFHFYS1ZGC"
+    },
+    {
         "image": "/certificates/img/LDYSRAU1WZGD.png",
         "title": "Understanding LLMs: GenAI, RAG & Prompting Fundamentals",
         "issued": "Issued Oct 2026",
